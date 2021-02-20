@@ -5,9 +5,9 @@
 ## Run using docker
    1. Use the below command to execute it in Docker conatainer
 
-                docker run --rm -p 8080:8080 -d --name rest-api org.sathya/rest-apie
+                docker run --rm -p 8080:8080 -d --name rest-api  sathyendran/rest-api
 
-   2. Access the API using Swagger
+## Access the API using Swagger
               
                http://<host IP Adress>:8080/swagger-ui.html#
                Ex : http://localhost:8080/swagger-ui.html#  for Local host
